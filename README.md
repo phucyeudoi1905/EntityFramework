@@ -39,7 +39,7 @@ Dự án này thực hiện bài thực hành về Entity Framework với 4 câu
 
 - .NET 6.0 SDK
 - SQL Server LocalDB (hoặc SQL Server Express)
-- Visual Studio 2022 hoặc VS Code
+- Visual Studio 2022 
 
 ## Cách chạy
 
@@ -122,3 +122,4 @@ Server=(localdb)\mssqllocaldb;Database=[TênDatabase];Trusted_Connection=true;Mu
 ### Lỗi build
 - Chạy `dotnet restore` để restore packages
 - Kiểm tra phiên bản .NET SDK
+
